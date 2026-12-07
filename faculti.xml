@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<facultilist>
+    <faculti>
+        <name>dr jagin patel</name>
+        <department>computer science</department>
+    </faculti>
+    <faculti>
+        <name>dr suuklaser</name>
+        <department>commers</department>
+    </faculti>
+    <faculti>
+        <name>dr pares </name>
+        <department>arts</department>
+    </faculti>
+</facultilist>

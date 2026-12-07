@@ -1,0 +1,30 @@
+
+
+.hero {
+  background-color: #e0f0ff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+section.about,
+section.content {
+  padding: 40px 20px;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+section ul {
+  margin-left: 20px;
+  list-style: disc;
+}
+
+

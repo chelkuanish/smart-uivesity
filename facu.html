@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>using ajax and xml</title>
+</head>
+<script>
+    function loadfaculti() {
+        var xhttp = XMLHttpRequest();
+
+        xhttp.onreadystatechange = function() {
+            if (xhttp.redaystate == 4 && xhttp.status == 200) {
+                var xmldoc = xhttp.responsexml;
+                var faculty = xmldoc.getelimentsbytagname("faculti");
+                var output = "";
+
+                for (var i = 0; i < faculty.length; i++) {
+                    var name = faculty.getelimentsbytagname("name")[0].childnodes[0].nodevalue;
+                    var department = faculty.getelimentsbytagname("department")[0].childnodes[0].nodevalue;
+
+                    output += "<p><b>name:</b>" + name + "<br>";
+                    output += "<p><b>department:</b>" + department + "<br>";
+
+
+
+                }
+                document.getElementById("result").innerHTML
+                l = output;
+
+
+            }
+
+        }
+
+
+
+    }
+</script>
+
+<body>
+
+</body>
+
+</html>

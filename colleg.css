@@ -1,0 +1,79 @@
+.hero {
+    background-color: #e0f0ff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.page-title {
+    padding: 30px 20px;
+    background-color: #d6eaff;
+    text-align: center;
+}
+
+.page-title h1 {
+    font-size: 28px;
+}
+
+.content {
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.content h2 {
+    margin-bottom: 15px;
+    color: #003366;
+}
+
+.content ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.content ul li {
+    margin: 10px 0;
+}
+
+.content ul li a {
+    color: #0055aa;
+    text-decoration: none;
+}
+
+.content ul li a:hover {
+    text-decoration: underline;
+}
+
+.add button {
+    height: 70px;
+    width: 200px;
+    background-color: rgb(23, 51, 116);
+    color: black;
+    border: none;
+    border-color: black;
+    border-radius: 50px;
+    margin-left: 50px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.add button:hover {
+    background-color: #0055aa;
+    color: white;
+}
+
+#logo {
+    color: white;
+    font-family: arial, sans-serif;
+    font-size: 30px;
+    font-style: italic;
+    height: 50px;
+}
